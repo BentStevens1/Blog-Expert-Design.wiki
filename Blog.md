@@ -15,8 +15,9 @@ Zwerfkeet, het muziekproject van Graffiti vzw, is een werfkeet die omgebouwd is 
 
 ***
 
+<img width="600" alt="Screenshot 2023-01-13 at 13 31 55" src="https://user-images.githubusercontent.com/91562795/212321451-94b44b0a-3c5e-4589-a8b9-22b6eda6d631.png">
 
-![Screenshot 2023-01-13 at 12 20 18](https://user-images.githubusercontent.com/91562795/212309316-e146f9ba-9a58-4e27-ad8b-53c6afe7ba64.png)
+
 
 
 # Concept
@@ -46,6 +47,8 @@ Omdat we maandag op campus feedback aan de eerstejaars moesten geven, heb ik nie
 
 Dinsdag was ik vooral gaan experimenteren. Blender is een hele sterke tool en de mogelijkheden zijn eindeloos. Daarom moest ik een goed idee hebben waarin ik me juist wilde gaan verdiepen. Omdat ik deze keer me wou gaan werken met textures en gedetailleerde structuren bekeek ik heel wat videos op youtube dat gingen over texturing. Al snel belande ik in het youtube algoritme en verschillende uren gingen voorbij. 
 
+
+Ik leerde heel wat over de verschillende workspaces binnen blender zoals de texture node editor, uv editor, geometry nodes en de shader node editor. 
 Verschillende creators die ik bekeek:
 
 
@@ -53,11 +56,6 @@ Verschillende creators die ik bekeek:
 <img width="300" alt="Screenshot 2023-01-13 at 12 31 08" src="https://user-images.githubusercontent.com/91562795/212310741-44228ffb-f374-4c32-adfc-abd178d25711.png">
 <img width="300" alt="Screenshot 2023-01-13 at 12 30 44" src="https://user-images.githubusercontent.com/91562795/212310743-33d5af4e-0719-46dd-8ca1-7235adb53931.png">
 <img width="300" alt="Screenshot 2023-01-13 at 12 30 33" src="https://user-images.githubusercontent.com/91562795/212310747-05443a16-154f-4c50-9d42-47c2d7956234.png">
-
-***
-
-Ik leerde heel wat over de verschillende workspaces binnen blender zoals de texture node editor, uv editor, geometry nodes en de shader node editor. 
-
 
 # Woensdag 11/01
 
@@ -68,12 +66,13 @@ Woensdag was het tijd om wat van deze technieken te gaan uitproberen. Voor mijn 
 <img width="600" alt="Screenshot 2023-01-13 at 13 31 55" src="https://user-images.githubusercontent.com/91562795/212321221-48b4346f-d7b5-4042-96f3-980a1a36e4be.png">
 
 
+***
 
 Ook experimenteerde ik al met wat omgevingselementen zoals HDRI lighting en grond textures. Dit omdat ik voor mijn scene een omgeving zoU moeten modellen. Ik installeerde ook een add-on (GScatter) om wat gras toe te voegen. Dit zijn echter experimenten. Omdat deze scene heel wat realistische elementen zal hebben, moet ik ook op mijn render tijden letten. Het is belangrijk dat ik bij het creëren van verschillende elementen de 'zwaarheid' van de scene in mijn achterhoofd hou. 
 
 ***
 
-<img width="600" alt="Screenshot 2023-01-11 at 15 42 47" src="https://user-images.githubusercontent.com/91562795/212312681-cdcd834e-3230-40d6-9042-b195562c8c9e.png">
+![Screenshot 2023-01-13 at 13 36 06](https://user-images.githubusercontent.com/91562795/212321912-11ba7c78-37c4-48ab-99c1-74c8dbc1d155.png)
 
 
 # Donderdag 12/01
