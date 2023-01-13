@@ -63,7 +63,8 @@ Woensdag was het tijd om wat van deze technieken te gaan uitproberen. Voor mijn 
 
 ***
 
-<img width="600" alt="Screenshot 2023-01-13 at 13 31 55" src="https://user-images.githubusercontent.com/91562795/212321221-48b4346f-d7b5-4042-96f3-980a1a36e4be.png">
+![Screenshot 2023-01-13 at 13 36 06](https://user-images.githubusercontent.com/91562795/212321912-11ba7c78-37c4-48ab-99c1-74c8dbc1d155.png)
+
 
 
 ***
@@ -72,7 +73,7 @@ Ook experimenteerde ik al met wat omgevingselementen zoals HDRI lighting en gron
 
 ***
 
-![Screenshot 2023-01-13 at 13 36 06](https://user-images.githubusercontent.com/91562795/212321912-11ba7c78-37c4-48ab-99c1-74c8dbc1d155.png)
+<img width="600" alt="Screenshot 2023-01-11 at 15 42 47" src="https://user-images.githubusercontent.com/91562795/212325645-28008826-4ce4-4b5a-be29-8b8840e173b8.png">
 
 
 # Donderdag 12/01
