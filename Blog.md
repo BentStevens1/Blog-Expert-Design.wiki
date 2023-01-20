@@ -112,3 +112,98 @@ Ook maakte ik een snelle mockup van hoe mijn UI er zou kunnen gaan uitzien. Dit 
 
 <img width="600" alt="Screenshot 2023-01-13 at 13 29 10" src="https://user-images.githubusercontent.com/91562795/212320560-08a6176e-dfb9-421f-9b38-33fb92f33b5f.png">
 
+
+# Zondag 15/01
+
+Zondag ging ik verder met het texturen van de omgeving. Ik experimenteerde met verschillende fotos van gebouwen die ik in blender vorm kom geven in mijn 3d space. Ik gebruikte een techniek waarin je cuts maakt in de plane en bepaalde delen extrude of aanpast. Zo geef je beetje bij beetje het gebouw diepgang. Ook wou ik de grond wat interessanter maken. Ik volgde een tutorial om plassen toe te voegen. Dit zou ik later gaan vervangen door gras. 
+
+
+<img src="https://user-images.githubusercontent.com/91562795/213688704-83954802-8169-402f-add5-4931768ecbcf.png" width="700">
+
+<img src="https://user-images.githubusercontent.com/91562795/213688681-d7065b39-6beb-4189-8472-bc7fb0150667.png" width="700">
+
+
+# Maandag 16/01
+
+Vanaf maandag begon mijn scene echt vorm te krijgen. Ik vulde de voorgrond op met gras en bomen. Dit was een groot verschil. Ook was het tijd om die dag te focussen op de camera en belichting. De belichting vind ik het belangrijkste aan een render. Dit zal ervoor zorgen dat je compositie echt en professioneel lijkt. 
+
+Het gras voegde ik toe met een externe add-on genaamd GScatter. Hiermee kan je met een brush handmatig je gras gaan 'inpainten'. Je hebt ook heel wat sliders voor de scale, randomness, density, enz. Om het gras echt te lijken moest ik de grond wat minder vlak maken. Dit deed ik door te gaan sculpten. Met een sculptbrush kan je zo de plane gaan verhogen op bepaalde plekken. Dit deed ik op plaatsen waar dat logisch was. De zijkanten aan de gebouwen en muur en ook wat aan de zwerfkeet zelf. 
+
+<img src="https://user-images.githubusercontent.com/91562795/213690308-59187355-294a-413b-8b6f-4b8ae9d54e7a.png" width="700">
+
+<img src="https://user-images.githubusercontent.com/91562795/213690418-c597668b-e522-4bf3-9e47-43ace9f9969e.png" width="600">
+
+<img src="https://user-images.githubusercontent.com/91562795/213690431-cb6228c6-a533-44ad-bf80-753c58c8cb40.png" width="600">
+
+***
+
+Vanaf dit moment begon mijn blender het ook moeilijker te krijgen. Door alle extra geometrie van het gras en bomen gaat de rendertijd flink naar omhoog. Ook is de live preview veel trager. Nadat ik de scene eens had gerenderd was het tijd om snel eens de website header te gaan mockuppen. 
+
+De render zou full frame de header zijn van de website. Dit gemixt met 2d elementen die ook voor de navigatie zullen zorgen. Ik opende de scene in photoshop, deed een simpele color correction en experimenteerde wat met typo. 
+
+c
+
+# Dinsdag 17/01
+
+Dinsdag had ik weer consult met Griet. Hier toonde ik mijn progress en gingen we over mijn progress report en blog. Ze stelde ook voor om eens een consult in te plannen met Frédéric om het eens te hebben over mijn 3d. Ik stuurde hem een mail en plande een gesprek in op donderdag. 
+
+De rest van de dag heb ik wat geëxperimenteerd met verschillende materials die ik vond online. 
+
+
+# Woensdag 18/01 
+
+Ik was nu redelijk tevreden met hoe mijn scene eruit zag. Enkel moest de zwerfkeet zelf nog vorm krijgen. Dit is ook het centrale focuspunt in mijn compositie. Eerst wou ik de bestaande texture van de zwerfkeet overnemen door een foto te gebruiken. Maar al snel bleek dat de kwaliteit van de foto niet hoog genoeg was. 
+
+<img src="https://user-images.githubusercontent.com/91562795/213693907-d790a560-37c8-4867-95c1-7deeb2840b2a.png" width="500">
+
+***
+
+Ik zou dus mijn eigen texture gaan maken. Dit geeft me ook meer vrijheid. Ik vond het belangrijk om de graffiti stijl door te trekken. Online vond ik een gratis generator waar ik mijn eigen graffiti letters kon laten maken. Later gebruikte ik photoshop de texture op maat te maken. Ik nam enkele elementen van de bestaande zwerfkeet over. Zo gebruikte ik hun logo en het logo van hun sponsor Sony Music. Daarna gebruikte ik wat stof en scratch overlays om het effect wat geloofwaardiger te maken. Ik maakte een witte en een zwarte variant. 
+
+<img width="500" alt="texture zwerfkeet-ps" src="https://user-images.githubusercontent.com/91562795/213694826-9c323f97-64a8-43fa-8501-7f92b7b551e0.png">
+
+<img width="500" alt="texture zwerfkeet-ps2" src="https://user-images.githubusercontent.com/91562795/213694772-12646e36-53af-4a32-9136-49f0d00f1e27.png">
+
+
+***
+
+
+<img src="https://user-images.githubusercontent.com/91562795/213695183-40481c98-adab-4e75-8e7e-18025c9ff038.png" width="800">
+<img src="https://user-images.githubusercontent.com/91562795/213695316-158859d9-41de-4865-bd35-f4686aca3f57.png" width="500">
+<img src="https://user-images.githubusercontent.com/91562795/213695391-d2610219-6934-4195-8a8e-d15471a73593.png" width="500">
+
+
+***
+
+
+# Donderdag 19/01
+
+Donderdag werkte ik verder aan de keet. Hij had wel al een texture maar voor de rest waren de materials nog steeds de standaard. Ook paste ik de grote van de afbeelding wat aan. Ik gaf de klink van de deuren en onderste baren een metalen texture. 
+
+Voor mijn detailpagina van de jonge artiesten wou ik een transitie maken naar de binnenkant van de keet. Het concept zou zijn dat nadat de gebruiker op een naam van een artiest klikt, de camera een beweging naar de binnenkant van de caravan maakt. Hier zou ik een match cut kunnen maken naar een andere 3d scene, namelijk het interieur. Daar kan ik op een creative manier de info en nummers van die artiest weergeven (schermen, post-its, audiofragmenten). Ik maakte de animatie van de camera al maar ga deze pas uitrenderen als de scene helemaal af is.
+
+<img src="https://user-images.githubusercontent.com/91562795/213697227-a1193265-9c31-471e-aba9-c2ba71226d2d.png" width="750">
+<img src="https://user-images.githubusercontent.com/91562795/213697291-887a5923-2c1e-4dbf-980a-2048e44f2016.png" width="400">
+
+Ook had ik een snel consultmoment met Frédéric. Ik liet mijn 3d render zien. Hier kwam wat feedback uit:
+
+* Wireframen detailpagina
+* Render alleen =/= een site
+* Meer website gevoel erin krijgen
+* Typo en stijl matchen met doelgroep
+* Verschillende software gebruiken (photoshop, after effects, enz)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
