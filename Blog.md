@@ -141,13 +141,19 @@ Vanaf dit moment begon mijn blender het ook moeilijker te krijgen. Door alle ext
 
 De render zou full frame de header zijn van de website. Dit gemixt met 2d elementen die ook voor de navigatie zullen zorgen. Ik opende de scene in photoshop, deed een simpele color correction en experimenteerde wat met typo. 
 
-c
+
 
 # Dinsdag 17/01
 
 Dinsdag had ik weer consult met Griet. Hier toonde ik mijn progress en gingen we over mijn progress report en blog. Ze stelde ook voor om eens een consult in te plannen met Frédéric om het eens te hebben over mijn 3d. Ik stuurde hem een mail en plande een gesprek in op donderdag. 
 
-De rest van de dag heb ik wat geëxperimenteerd met verschillende materials die ik vond online. 
+De render zou full frame de header zijn van de website. Dit gemixt met 2d elementen die ook voor de navigatie zullen zorgen. Ik opende de scene in photoshop, deed een simpele color correction en experimenteerde wat met typo. De rest van de dag heb ik wat geëxperimenteerd met verschillende materials die ik vond online. 
+
+<img src="https://user-images.githubusercontent.com/91562795/213723480-e36282d1-b9b1-435d-a931-cfd58063532c.png" width="600">
+
+
+
+
 
 
 # Woensdag 18/01 
