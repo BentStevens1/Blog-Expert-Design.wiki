@@ -185,6 +185,10 @@ Voor mijn detailpagina van de jonge artiesten wou ik een transitie maken naar de
 <img src="https://user-images.githubusercontent.com/91562795/213697227-a1193265-9c31-471e-aba9-c2ba71226d2d.png" width="750">
 <img src="https://user-images.githubusercontent.com/91562795/213697291-887a5923-2c1e-4dbf-980a-2048e44f2016.png" width="400">
 
+
+***
+
+
 Ook had ik een snel consultmoment met Frédéric. Ik liet mijn 3d render zien. Hier kwam wat feedback uit:
 
 * Wireframen detailpagina
