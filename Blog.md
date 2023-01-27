@@ -175,8 +175,8 @@ Ik zou dus mijn eigen texture gaan maken. Dit geeft me ook meer vrijheid. Ik von
 
 
 <img src="https://user-images.githubusercontent.com/91562795/213695183-40481c98-adab-4e75-8e7e-18025c9ff038.png" width="800">
-<img src="https://user-images.githubusercontent.com/91562795/213695316-158859d9-41de-4865-bd35-f4686aca3f57.png" width="500">
-<img src="https://user-images.githubusercontent.com/91562795/213695391-d2610219-6934-4195-8a8e-d15471a73593.png" width="500">
+<img src="https://user-images.githubusercontent.com/91562795/213695316-158859d9-41de-4865-bd35-f4686aca3f57.png" width="420">
+<img src="https://user-images.githubusercontent.com/91562795/213695391-d2610219-6934-4195-8a8e-d15471a73593.png" width="420">
 
 
 ***
