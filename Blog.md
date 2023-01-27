@@ -182,7 +182,7 @@ Ik zou dus mijn eigen texture gaan maken. Dit geeft me ook meer vrijheid. Ik von
 ***
 
 
-# Donderdag 19/01
+# Donderdag 19/01 - Vrijdag 20/01
 
 Donderdag werkte ik verder aan de keet. Hij had wel al een texture maar voor de rest waren de materials nog steeds de standaard. Ook paste ik de grote van de afbeelding wat aan. Ik gaf de klink van de deuren en onderste baren een metalen texture. 
 
@@ -202,6 +202,66 @@ Ook had ik een snel consultmoment met Frédéric. Ik liet mijn 3d render zien. H
 * Meer website gevoel erin krijgen
 * Typo en stijl matchen met doelgroep
 * Verschillende software gebruiken (photoshop, after effects, enz)
+
+# Zaterdag 21/01
+
+Tijd voor animatie. Ik maakte in photoshop heel wat varianten op de UI van de homepage. Deze zou ik dan later gaan animeren in after effects. Ik vond het belangrijk dat ik de diepte van de 3d render behouden werd. Dit wou ik eerst gaan uitrenderen binnen Blender zelf, maar merkte dat dit onmogelijk was met de lange rendertijden. Daarom besloot ik dit te 'faken' binnen after effects. Door een camera aan mijn scene toe te voegen en de layers op een verschillende z-positie te plaatsen creëer je een fake 3d effect. 
+
+<img src="https://user-images.githubusercontent.com/91562795/215077217-9e1c4997-c116-470f-a19c-b85d1ace9583.png" width="400">
+<img src="https://user-images.githubusercontent.com/91562795/215077251-2e9a1fa6-b586-41b6-ad38-9b0d06327113.png" width="400">
+<img src="https://user-images.githubusercontent.com/91562795/215077261-45545a8c-249b-4ea9-a80c-0ffeb664f55c.png" width="400">
+<img src="https://user-images.githubusercontent.com/91562795/215077271-3abd8c51-f4d3-401f-baef-117391e7148c.png" width="400">
+
+
+***
+
+
+# Zondag 22/01
+
+Zondag renderde ik de transitie animatie uit voor de overgang van de buitenkant naar de binnenkant van de keet. Ondertussen maakte ik een snelle mockup van het interieur. Ik experimenteerde verschillende camera instellingen in blender en maakte een snelle compositie. Ik vond dit belangrijk om al te hebben omdat de volgende dag een kort feedback moment op campus stond ingepland. 
+
+De UI binnen in de. caravan zou ook met overlays gaan werken. De gebruiker zal in een 3d omgeving terecht komen. Daar zal hij een interactie kunnen aangaan door op verschillende objecten te klikken en zo meer informatie te krijgen over de jongeren. 
+
+<img width="960" alt="heeel snelle mockup" src="https://user-images.githubusercontent.com/91562795/215078451-b4eae0d2-86dc-4c35-8ee5-f54dea920678.png">
+
+
+***
+
+
+# Maandag 23/01
+
+Maandag had ik in de voormiddag een kort feedback moment op campus. Het was de bedoeling om één voor één naar voor te komen en ons project kort even uit te leggen. Het was een zeer leerzaam moment. Je kon je eigen vooruitgang vergelijken met de andere, al was dat soms moeilijk door de verschillende soorten projecten. 
+
+
+# Dinsdag 24/01 - Woensdag 25/01
+
+Dinsdag en woensdag was ik vooral bezig met het modellen. Het interieur van de keet moest gevuld worden met allerlei objecten die je in de echte zwerfkeet ook zou vinden. Ik wou graag zo veel mogelijk objecten zelf modellen en dus zo min mogelijk gebruik maken van externe models. Al heb ik wel een bestaand model van de opnamemicrofoon moeten gebruiken. Dit omdat deze een centrale rol speelt binnen de keet en ik deze zelf niet realistisch genoeg kon namaken. 
+
+
+<img src="https://user-images.githubusercontent.com/91562795/215081647-c1fac1fa-1b3c-4496-9604-98a821f85a2d.png" width="500">
+
+***
+
+Na het modellen van de objecten was het tijd om deze te gaan texturen. Hier heb ik heel vaak gebruik gemaakt van verschillende reference images om de textuur en kleur van de models zo goed mogelijk na te bootsen. 
+
+<img src="https://user-images.githubusercontent.com/91562795/215081539-fe693e18-94d2-4eb5-b33a-652a140b5dee.png" width="500">
+
+
+***
+
+# Donderdag 26/01
+
+De interieur scene zoals het nu is, is redelijk saai en flat. Het ziet er ook helemaal niet zo realistisch uit. Op donderdag was het tijd om de scene te gaan plaatsen in de bestaande buitenomgeving en te spelen met verschillende belichting. 
+
+Ik vond het belangrijk dat de gebruiker nog steeds de link zou leggen naar de omgeving van de header image. Daarom moesten de beide renders/scenes wat in dezelfde stijl belicht zijn. Ik maakte een raam in de achterkant van de keet zodat je nog steeds een deeltje van de omgeving kon zien. Ook voegde ik een 'sun light' toe zodat er een lichtinval in de keet ontstond. 
+
+
+<img src="https://user-images.githubusercontent.com/91562795/215083559-7ed52d65-1e94-4d52-a478-7b2a1849e6ea.png" width="500">
+<img src="https://user-images.githubusercontent.com/91562795/215083293-fa3fc3aa-bdfa-4014-a4a3-3f6ec9f8e9a8.png" width="500">
+
+
+
+
 
 
 
