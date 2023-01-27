@@ -207,10 +207,10 @@ Ook had ik een snel consultmoment met Frédéric. Ik liet mijn 3d render zien. H
 
 Tijd voor animatie. Ik maakte in photoshop heel wat varianten op de UI van de homepage. Deze zou ik dan later gaan animeren in after effects. Ik vond het belangrijk dat ik de diepte van de 3d render behouden werd. Dit wou ik eerst gaan uitrenderen binnen Blender zelf, maar merkte dat dit onmogelijk was met de lange rendertijden. Daarom besloot ik dit te 'faken' binnen after effects. Door een camera aan mijn scene toe te voegen en de layers op een verschillende z-positie te plaatsen creëer je een fake 3d effect. 
 
-<img src="https://user-images.githubusercontent.com/91562795/215077217-9e1c4997-c116-470f-a19c-b85d1ace9583.png" width="500">
-<img src="https://user-images.githubusercontent.com/91562795/215077251-2e9a1fa6-b586-41b6-ad38-9b0d06327113.png" width="500">
-<img src="https://user-images.githubusercontent.com/91562795/215077261-45545a8c-249b-4ea9-a80c-0ffeb664f55c.png" width="500">
-<img src="https://user-images.githubusercontent.com/91562795/215077271-3abd8c51-f4d3-401f-baef-117391e7148c.png" width="500">
+<img src="https://user-images.githubusercontent.com/91562795/215077217-9e1c4997-c116-470f-a19c-b85d1ace9583.png" width="400">
+<img src="https://user-images.githubusercontent.com/91562795/215077251-2e9a1fa6-b586-41b6-ad38-9b0d06327113.png" width="400">
+<img src="https://user-images.githubusercontent.com/91562795/215077261-45545a8c-249b-4ea9-a80c-0ffeb664f55c.png" width="400">
+<img src="https://user-images.githubusercontent.com/91562795/215077271-3abd8c51-f4d3-401f-baef-117391e7148c.png" width="400">
 
 
 ***
