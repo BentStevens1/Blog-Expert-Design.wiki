@@ -215,6 +215,12 @@ Tijd voor animatie. Ik maakte in photoshop heel wat varianten op de UI van de ho
 
 ***
 
+<img src="https://user-images.githubusercontent.com/91562795/215111429-835f71d5-6bfc-4fa1-8acc-a10394f9e04f.png" width="800">
+
+
+
+***
+
 
 # Zondag 22/01
 
