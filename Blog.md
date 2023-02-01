@@ -267,11 +267,20 @@ Ik vond het belangrijk dat de gebruiker nog steeds de link zou leggen naar de om
 
 # Zaterdag 28/01 - Zondag 29/01
 
-In het weekend was het tijd voor 2d-animatie. Ik had nu al mijn 3d assets en frames voor animatie.
+In het weekend was het tijd voor 2d-animatie. Ik had nu al mijn 3d assets en frames voor animatie. Maar 3d renders alleen zijn nog geen website. Ik vond het belangrijk dat De 2D elementen bijdroegen aan de 3d omgeving. Het was niet de bedoeling dat de 3d renders gebruikt werden als header image. De gebruiker moet het gevoel hebben dat hij/zij in deze 3d omgeving terechtkomt. Door te klikken op verschillende 2elementen en knoppen zou je zou verder in de wereld kunnen gaan en meer informatie vinden over de jonger artiesten. 
+
+Ook moesten er wat overlays gemaakt worden. Zo heb je de overlay waar de gebruiker meer informatie zou kunnen vinden over de VZW en het concept "de Zwerfkeet". Deze designde ik eerst in Figma om deze erna in after effects te integreren. Op de detail pagina van de jonge artiesten kan je hun beter leren kennen door een korte bio te lezen en hun song af te spelen. Ook hier moesten overlays voor gemaakt worden. De info van de jongeren haalde ik uit youtube interviews waar ze zich één voor één voorstelde. Dit vatte ik dan samen in een klein tekstje. Hun songs haalde ik van Soundcloud. 
+
 
 # Maandag 30/01
 
+Ook maakte ik mijn presentatie voor de jury. Ik had disndag om 11u oefenpresentatie voor Griet.
+
 # Dinsdag 31/01
+
+Dinsdagochtend deed ik nog wat finale aanpassingen aan mijn presentatie. Daarna oefende ik deze enkele keren. Om 11u deed ik de presentatie voor Griet. Hieruit kwam wat feedback:
+
+* 
 
 # Woensdag 31/01
 
