@@ -265,26 +265,51 @@ Ik vond het belangrijk dat de gebruiker nog steeds de link zou leggen naar de om
 <img src="https://user-images.githubusercontent.com/91562795/215083559-7ed52d65-1e94-4d52-a478-7b2a1849e6ea.png" width="500">
 <img src="https://user-images.githubusercontent.com/91562795/215083293-fa3fc3aa-bdfa-4014-a4a3-3f6ec9f8e9a8.png" width="800">
 
+
+***
+
+
 # Zaterdag 28/01 - Zondag 29/01
 
-In het weekend was het tijd voor 2d-animatie. Ik had nu al mijn 3d assets en frames voor animatie. Maar 3d renders alleen zijn nog geen website. Ik vond het belangrijk dat De 2D elementen bijdroegen aan de 3d omgeving. Het was niet de bedoeling dat de 3d renders gebruikt werden als header image. De gebruiker moet het gevoel hebben dat hij/zij in deze 3d omgeving terechtkomt. Door te klikken op verschillende 2elementen en knoppen zou je zou verder in de wereld kunnen gaan en meer informatie vinden over de jonger artiesten. 
+In het weekend was het tijd voor 2d-animatie. Ik had nu al mijn 3d assets en frames klaarstaan. Maar 3d renders alleen zijn nog geen website. Ik vond het belangrijk dat De 2D elementen bijdroegen aan de 3d omgeving. Het was niet de bedoeling dat de 3d renders gebruikt werden als header image. De gebruiker moet het gevoel hebben dat hij/zij in deze 3d omgeving terechtkomt. Door te klikken op verschillende 2D elementen en knoppen zou je verder in de wereld kunnen gaan en meer informatie kunnen vinden over de jonge artiesten. 
 
-Ook moesten er wat overlays gemaakt worden. Zo heb je de overlay waar de gebruiker meer informatie zou kunnen vinden over de VZW en het concept "de Zwerfkeet". Deze designde ik eerst in Figma om deze erna in after effects te integreren. Op de detail pagina van de jonge artiesten kan je hun beter leren kennen door een korte bio te lezen en hun song af te spelen. Ook hier moesten overlays voor gemaakt worden. De info van de jongeren haalde ik uit youtube interviews waar ze zich één voor één voorstelde. Dit vatte ik dan samen in een klein tekstje. Hun songs haalde ik van Soundcloud. 
+Ook moesten er wat overlays gemaakt worden. Zo heb je de overlay waar de gebruiker meer informatie zou kunnen vinden over de VZW en het concept "de Zwerfkeet". Deze designde ik eerst in Figma om daarna in after effects te integreren. Op de detail pagina van de jonge artiesten kan je ze beter leren kennen door een korte bio te lezen en hun song af te spelen. Ook hier moesten overlays voor gemaakt worden. De info van de jongeren haalde ik uit youtube interviews waar ze zich één voor één voorstelde. Dit vatte ik dan samen in een klein tekstje. Hun songs haalde ik van Soundcloud. 
+
+<img src="https://user-images.githubusercontent.com/91562795/216041483-0d81cf8d-71f6-423e-9451-aff47b4d2e57.png" width="700">
+
+<img src="https://user-images.githubusercontent.com/91562795/216041468-324a3178-a48d-4bd9-875c-db1299a37068.jpg" width="700">
+
+
+***
+
 
 
 # Maandag 30/01
 
-Ik was zou goed als klaar met de walkthrough video van mijn website en had dus wat tijd over. Omdat ik absurde rendertijden in Blender wou vermijden deed ik het merendeel van de animatie in After Effects. Maar omdat ik de twee 3d omgevingen heb in Blender zijn de mogelijkheden eindeloos. Aangezien ik nu wat tijd over had besloot ik om nog een extra animatie uit te renderen in de nacht. De animatie voor het afspelen van de song was heel 2d based. Deze wou ik vervangen door een 3d animatie van 3 seconden. Dit renderde ik in de nacht uit.Ook maakte ik mijn presentatie voor de jury. Ik had dinsdag om 11u oefenpresentatie voor Griet.
+Ik was zou goed als klaar met de walkthrough animatie video van mijn website en had dus wat tijd over. Omdat ik initieel absurde rendertijden in Blender wou vermijden deed ik het merendeel van de animatie in After Effects. Maar omdat ik de twee 3d omgevingen heb in Blender zijn de mogelijkheden eindeloos. Aangezien ik nu wat tijd over had besloot ik om nog een extra animatie uit te renderen in de nacht. De animatie voor het afspelen van de song was heel 2d-based. Deze wou ik vervangen door een 3d animatie van 3 seconden. Dit renderde ik snachts uit. Ook maakte ik mijn presentatie voor de jury. Dit omdat ik dinsdag om 11u een oefenpresentatie voor Griet had.
+
+<img width="500" alt="Screenshot 2023-02-01 at 13 24 41" src="https://user-images.githubusercontent.com/91562795/216041830-43fab610-2478-4626-9094-8184f5370296.png">
+
+
+***
+
+
 
 # Dinsdag 31/01
 
 Dinsdagochtend deed ik nog wat finale aanpassingen aan mijn presentatie. Daarna oefende ik deze enkele keren. Om 11u deed ik de presentatie voor Griet. Hieruit kwam wat feedback:
 
+* Sneakpeak van eindproduct voor design proces
+* Voorbeeldwebsites in pp ipv links
+* Naam vermelde laatste slide
+* Definite immersive webdesign laten vallen
 
+In de namiddag maakte ik de animatie af die ik in de nacht had uitgerenderd.
 
-* 
 
 # Woensdag 31/01
+
+Op woensdag sprokkelde ik al mijn bestanden en assets bij elkaar en diende ik in. 
 
 
 
