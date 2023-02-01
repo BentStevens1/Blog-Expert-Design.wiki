@@ -274,11 +274,13 @@ Ook moesten er wat overlays gemaakt worden. Zo heb je de overlay waar de gebruik
 
 # Maandag 30/01
 
-Ook maakte ik mijn presentatie voor de jury. Ik had disndag om 11u oefenpresentatie voor Griet.
+Ik was zou goed als klaar met de walkthrough video van mijn website en had dus wat tijd over. Omdat ik absurde rendertijden in Blender wou vermijden deed ik het merendeel van de animatie in After Effects. Maar omdat ik de twee 3d omgevingen heb in Blender zijn de mogelijkheden eindeloos. Aangezien ik nu wat tijd over had besloot ik om nog een extra animatie uit te renderen in de nacht. De animatie voor het afspelen van de song was heel 2d based. Deze wou ik vervangen door een 3d animatie van 3 seconden. Dit renderde ik in de nacht uit.Ook maakte ik mijn presentatie voor de jury. Ik had dinsdag om 11u oefenpresentatie voor Griet.
 
 # Dinsdag 31/01
 
 Dinsdagochtend deed ik nog wat finale aanpassingen aan mijn presentatie. Daarna oefende ik deze enkele keren. Om 11u deed ik de presentatie voor Griet. Hieruit kwam wat feedback:
+
+
 
 * 
 
