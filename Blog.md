@@ -265,6 +265,16 @@ Ik vond het belangrijk dat de gebruiker nog steeds de link zou leggen naar de om
 <img src="https://user-images.githubusercontent.com/91562795/215083559-7ed52d65-1e94-4d52-a478-7b2a1849e6ea.png" width="500">
 <img src="https://user-images.githubusercontent.com/91562795/215083293-fa3fc3aa-bdfa-4014-a4a3-3f6ec9f8e9a8.png" width="800">
 
+# Zaterdag 28/01 - Zondag 29/01
+
+In het weekend was het tijd voor 2d-animatie. Ik had nu al mijn 3d assets en frames voor animatie.
+
+# Maandag 30/01
+
+# Dinsdag 31/01
+
+# Woensdag 31/01
+
 
 
 
